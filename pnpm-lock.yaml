@@ -1,0 +1,32 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    devDependencies:
+      '@types/scriptable-ios':
+        specifier: ^1.7.8
+        version: 1.7.8
+      typescript:
+        specifier: ^5.0.0
+        version: 5.9.3
+
+packages:
+
+  '@types/scriptable-ios@1.7.8':
+    resolution: {integrity: sha512-bPrNvdcZ/slH/rhdIlLfzXEug1pm3JHApcVuet7UchvHGFHZ8mWzfnuTB7wJKLq+eeC4gZ4QgHDKYJxrwkHOgw==}
+
+  typescript@5.9.3:
+    resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
+    engines: {node: '>=14.17'}
+    hasBin: true
+
+snapshots:
+
+  '@types/scriptable-ios@1.7.8': {}
+
+  typescript@5.9.3: {}
